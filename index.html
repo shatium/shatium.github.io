@@ -1,0 +1,2258 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   SHATIUM | El arte de dejar huella
+  </title>
+  <meta content="Conoce Essentials, Essentials Plus, Originals y Decants de SHATIUM." name="description"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+  <!-- ===== ESTILOS CSS ===== -->
+  <style>
+       * {
+        box-sizing: border-box;
+    }
+    html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 100px;
+    }
+    body {
+        margin: 0;
+        background: #0b0b0d;
+        color: #f5f5f7;
+        font: 400 15px/1.65 Montserrat,Arial,sans-serif;
+    }
+    h1,h2,h3,p,figure {
+        margin: 0;
+    }
+    h1,h2,h3 {
+        font-family: "Playfair Display",Georgia,serif;
+        font-weight: 500;
+        line-height: 1.15;
+    }
+    h1 {
+        font-size: clamp(3.3rem,10vw,7rem);
+        letter-spacing: .11em;
+    }
+    h2 {
+        font-size: clamp(2.2rem,5vw,4rem);
+        letter-spacing: -.025em;
+    }
+    h3 {
+        font-size: 1.45rem;
+    }
+    a {
+        color: inherit;
+        text-decoration: none;
+    }
+    button,a,summary {
+        touch-action: manipulation;
+    }
+    a:focus-visible,button:focus-visible,summary:focus-visible {
+        outline: 2px solid #aaa;
+        outline-offset: 5px;
+    }
+    .nav {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background: #101012f5;
+        border-bottom: 1px solid #ffffff20;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 14px max(5vw,18px);
+        gap: 18px;
+    }
+    .word {
+        font-family: Georgia,serif;
+        letter-spacing: .16em;
+        font-size: 1.15rem;
+    }
+    .navlinks {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        font-size: .72rem;
+        color: #d5d5da;
+    }
+    .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 12px 24px;
+        border: 1px solid #c9c9d2;
+        border-radius: 40px;
+        background: linear-gradient(120deg,#fafafa,#b2b2ba,#eeeeef);
+        color: #111;
+        font-weight: 700;
+        font-size: .73rem;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        cursor: pointer;
+    }
+    .btn.outline {
+        background: transparent;
+        color: inherit;
+        border-color: currentColor;
+    }
+    .hero {
+        text-align: center;
+        min-height: 76svh;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 21px;
+        padding: 72px 20px;
+        background: radial-gradient(ellipse at 50% 30%,#33333955,transparent 65%);
+    }
+    .logo {
+        width: 110px;
+        height: 110px;
+        object-fit: contain;
+    }
+    .silver {
+        background: linear-gradient(115deg,#fff,#96969e 45%,#f7f7f8 75%,#b6b6bd);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+    }
+    .eyebrow {
+        font-size: .68rem;
+        font-weight: 700;
+        letter-spacing: .22em;
+        text-transform: uppercase;
+        color: #a6a6b0;
+    }
+    .hero p:not(.eyebrow) {
+        color: #c6c6cc;
+        max-width: 480px;
+    }
+    .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+    }
+    .section {
+        padding: clamp(72px,10vw,140px) max(5vw,20px);
+        border-top: 1px solid #ffffff14;
+    }
+    .wrap {
+        max-width: 1120px;
+        margin: auto;
+    }
+    .heading {
+        text-align: center;
+        display: grid;
+        gap: 16px;
+        justify-items: center;
+        margin-bottom: 46px;
+    }
+    .heading p:not(.eyebrow) {
+        max-width: 560px;
+        color: #b6b6be;
+    }
+    .light {
+        background: #f4f4f6;
+        color: #171719;
+    }
+    .light .eyebrow,.light .heading p:not(.eyebrow) {
+        color: #64646d;
+    }
+    .glass {
+        border: 1px solid #ffffff29;
+        border-radius: 22px;
+        background: linear-gradient(145deg,#ffffff10,#ffffff02),#161619;
+        box-shadow: inset 0 1px 0 #ffffff18,0 12px 36px #0003;
+    }
+    .light .glass {
+        background: linear-gradient(145deg,#fff,#e9e9ed);
+        border-color: #d7d7dc;
+        box-shadow: 0 10px 26px #00000008;
+    }
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(4,minmax(0,1fr));
+        gap: 18px;
+    }
+    .gallery figure {
+        padding: 18px;
+        text-align: center;
+    }
+    .photo {
+        height: 200px;
+        display: grid;
+        place-items: center;
+    }
+    .photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        min-height: 0;
+    }
+    .no-photo {
+        height: auto;
+        min-height: 0;
+    }
+    .gallery figcaption {
+        font: 500 1.05rem/1.4 "Playfair Display",Georgia,serif;
+        margin-top: 12px;
+    }
+    .split {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+        align-items: center;
+    }
+    .panel {
+        padding: clamp(22px,4vw,42px);
+        display: grid;
+        gap: 17px;
+    }
+    .panel p {
+        color: #bcbcc4;
+    }
+    .light .panel p {
+        color: #62626b;
+    }
+    .price {
+        max-width: 720px;
+        margin: 32px auto 0;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-variant-numeric: tabular-nums;
+        text-align: center;
+    }
+    th,td {
+        padding: 14px 6px;
+        border-bottom: 1px solid #8883;
+    }
+    thead th {
+        font-size: .72rem;
+        text-transform: uppercase;
+    }
+    th small {
+        display: block;
+        font-size: .58rem;
+        color: inherit;
+        font-weight: 400;
+    }
+    tbody th {
+        font-weight: 500;
+        text-align: left;
+    }
+    tbody tr:last-child>* {
+        border: 0;
+    }
+    .formatimg {
+        height: 240px;
+        width: 100%;
+        object-fit: contain;
+    }
+    .tiles {
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 18px;
+    }
+    .tiles .panel {
+        align-content: start;
+    }
+    .tiles p {
+        font-size: .9rem;
+    }
+    .reviews {
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 16px;
+    }
+    .review {
+        padding: 22px;
+        display: grid;
+        gap: 15px;
+    }
+    .review p {
+        font-size: .9rem;
+        color: #d0d0d5;
+    }
+    .review-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+    }
+    .initial {
+        font-size: .8rem;
+        letter-spacing: .12em;
+    }
+    .stars {
+        color: #e2e2e7;
+        letter-spacing: .1em;
+    }
+    .subtle {
+        color: #a6a6af;
+        font-size: .75rem;
+        margin: 20px 0;
+        text-align: center;
+    }
+    .faq {
+        max-width: 760px;
+        margin: auto;
+    }
+    details {
+        padding: 20px 0;
+        border-bottom: 1px solid #ffffff25;
+    }
+    summary {
+        cursor: pointer;
+        font-weight: 600;
+    }
+    details p {
+        padding-top: 12px;
+        color: #c4c4cc;
+    }
+    .footer {
+        text-align: center;
+        padding: 60px 20px;
+        background: #080809;
+        color: #a6a6af;
+        display: grid;
+        gap: 18px;
+        justify-items: center;
+    }
+    .footer .word {
+        color: #fff;
+    }
+    .float.visible {
+        animation: float 9s ease-in-out infinite;
+    }
+    .float:nth-child(even) {
+        animation-delay: -4s;
+    }
+    @keyframes float {
+        50% {
+            transform: translateY(-4px);
+        }
+    }
+    .section-link {
+        text-align: center;
+        margin-top: 35px;
+    }
+    .menu-toggle {
+        display: none;
+    }
+    @media(max-width:760px) {
+        .nav {
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .navlinks {
+            order: 3;
+            width: 100%;
+            justify-content: space-between;
+            gap: 9px;
+            font-size: .67rem;
+        }
+        .nav .btn {
+            min-height: 36px;
+            padding: 8px 13px;
+            font-size: .62rem;
+        }
+        .hero {
+            min-height: 65svh;
+        }
+        .gallery {
+            grid-template-columns: repeat(2,minmax(0,1fr));
+            gap: 12px;
+        }
+        .gallery figure {
+            padding: 12px;
+        }
+        .photo {
+            height: 150px;
+        }
+        .split,.tiles,.reviews {
+            grid-template-columns: 1fr;
+        }
+        .heading {
+            margin-bottom: 30px;
+        }
+        .section {
+            padding-block: 72px;
+        }
+        .formatimg {
+            height: 190px;
+        }
+    }
+    @media(prefers-reduced-motion:reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+        .float.visible {
+            animation: none;
+        }
+    }
+    .mini-grid {
+        display: grid;
+        grid-template-columns: repeat(4,minmax(0,1fr));
+        gap: 16px;
+        margin: 24px 0;
+    }
+    .mini-flip {
+        display: block;
+        width: 100%;
+        height: 190px;
+        background: none;
+        border: 0;
+        padding: 0;
+        color: inherit;
+        perspective: 900px;
+        cursor: pointer;
+        font: inherit;
+        touch-action: pan-y;
+    }
+    .mini-inner {
+        display: block;
+        position: relative;
+        width: 100%;
+        height: 100%;
+        transform-style: preserve-3d;
+        transition: transform .65s ease;
+    }
+    .mini-flip[aria-pressed=true] .mini-inner {
+        transform: rotateY(180deg);
+    }
+    .mini-face {
+        position: absolute;
+        inset: 0;
+        border-radius: 18px;
+        border: 1px solid #ffffff35;
+        background: linear-gradient(145deg,#303035,#111113);
+        box-shadow: inset 0 1px 0 #ffffff20,0 8px 20px #0002;
+        backface-visibility: hidden;
+        -webkit-backface-visibility: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 9px;
+        padding: 14px;
+        overflow: hidden;
+    }
+    .light .mini-face {
+        background: linear-gradient(145deg,#fff,#e4e4e9);
+        border-color: #ccc;
+        color: #171719;
+    }
+    .mini-front strong {
+        font: 500 1.13rem/1.25 'Playfair Display',Georgia,serif;
+    }
+    .mini-mark {
+        font-size: 1.5rem;
+        color: #aaa;
+    }
+    .mini-face small {
+        font-size: .65rem;
+        line-height: 1.3;
+    }
+    .turnhint {
+        opacity: .7;
+    }
+    .mini-back {
+        transform: rotateY(180deg);
+        padding: 8px;
+    }
+    .mini-back img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+    .benefit-grid {
+        grid-template-columns: repeat(3,minmax(0,1fr));
+        margin: 0;
+    }
+    .benefit-grid .mini-flip {
+        height: 170px;
+    }
+    .delivery {
+        display: grid;
+        gap: 12px;
+        margin-top: 16px;
+    }
+    .delivery p {
+        padding-top: 4px;
+    }
+    .quiz-panel {
+        padding: 20px;
+    }
+    .quiz-grid {
+        display: grid;
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 14px;
+    }
+    .quiz-grid label {
+        display: grid;
+        gap: 8px;
+        font-size: .78rem;
+        color: #cfcfd6;
+    }
+    .quiz-grid span {
+        font-weight: 500;
+        color: #fff;
+    }
+    .quiz-grid select {
+        width: 100%;
+        border-radius: 14px;
+        border: 1px solid #ffffff2a;
+        background: #18181c;
+        color: #fff;
+        padding: 12px 14px;
+        font: inherit;
+    }
+    .quiz-actions {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 18px;
+    }
+    .quiz-copy {
+        text-align: left;
+        align-self: start;
+    }
+    .quiz-copy h3 {
+        font-size: 2rem;
+    }
+    .quiz-highlights {
+        margin: 16px 0 0;
+        padding-left: 18px;
+        color: #cfcfd6;
+        display: grid;
+        gap: 8px;
+    }
+    .recommend-group {
+        margin-top: 35px;
+    }
+    .recommend-group h3 {
+        text-align: center;
+    }
+    .recommend-group .mini-grid {
+        grid-template-columns: repeat(auto-fit,minmax(min(100%,160px),1fr));
+        max-width: 700px;
+        margin: 20px auto;
+    }
+    .decant-showcase {
+        max-width: 860px;
+        margin-inline: auto;
+        grid-template-columns: repeat(3,minmax(0,220px));
+        justify-content: center;
+    }
+    .mini-note {
+        height: 220px;
+    }
+    .mini-note .mini-face {
+        padding: 16px;
+        text-align: center;
+    }
+    .mini-note .mini-front strong {
+        font-size: 1.05rem;
+    }
+    .mini-note .mini-face small {
+        font-size: .72rem;
+        line-height: 1.35;
+    }
+    .decant-list {
+        max-width: 780px;
+        margin: 18px auto 0;
+        text-align: center;
+    }
+    .navlinks {
+        justify-content: center;
+    }
+    .mini-grid .mini-flip:focus-visible {
+        outline: 2px solid #888;
+        outline-offset: 3px;
+    }
+    .section {
+        scroll-margin-top: 20px;
+    }
+    @media(max-width:760px) {
+        .mini-grid {
+            grid-template-columns: repeat(2,minmax(0,1fr));
+            gap: 12px;
+        }
+        .mini-flip {
+            height: 160px;
+        }
+        .mini-front strong {
+            font-size: 1rem;
+        }
+        .benefit-grid {
+            grid-template-columns: minmax(0,220px);
+        }
+        .benefit-grid .mini-flip {
+            height: 155px;
+        }
+        .benefit-grid .mini-face {
+            padding: 6px;
+        }
+        .benefit-grid .mini-front strong {
+            font-size: .86rem;
+        }
+        .navlinks {
+            justify-content: center;
+        }
+        .quiz-grid {
+            grid-template-columns: 1fr;
+        }
+        .quiz-copy {
+            padding: 16px 0;
+        }
+        .decant-showcase {
+            grid-template-columns: 1fr;
+            max-width: 280px;
+        }
+        .mini-note {
+            height: 210px;
+        }
+    }
+    @media(prefers-reduced-motion:reduce) {
+        .mini-inner {
+            transition: none;
+        }
+    }
+    [hidden] {
+        display: none!important;
+    }
+    .decant-copy {
+        margin-top: 22px;
+    }
+    .decant-copy .panel {
+        min-height: unset;
+    }
+    .benefit-grid {
+        grid-template-columns: minmax(0,240px);
+        justify-content: center;
+    }
+    .benefit-grid .mini-flip {
+        margin-inline: auto;
+    }
+    .trend-entry {
+        text-align: center;
+        margin: 0 auto 28px;
+    }
+    .trend-panel {
+        max-width: 950px;
+        margin: 0 auto 38px;
+        text-align: center;
+        padding: clamp(18px,4vw,36px);
+    }
+    .trend-panel h3 {
+        font-size: clamp(1.5rem,3vw,2.2rem);
+        margin: 8px 0;
+    }
+    .trend-tabs {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin: 22px 0;
+    }
+    .trend-tabs button {
+        font: inherit;
+        font-size: .8rem;
+        color: #eee;
+        background: #202024;
+        border: 1px solid #ffffff35;
+        border-radius: 40px;
+        padding: 11px 22px;
+        cursor: pointer;
+    }
+    .trend-tabs button[aria-pressed=true] {
+        color: #111;
+        background: linear-gradient(135deg,#fff,#b6b6bf);
+    }
+    .trend-panel .mini-grid {
+        max-width: 790px;
+        margin: 18px auto 24px;
+        justify-content: center;
+        grid-template-columns: repeat(4,minmax(0,1fr));
+    }
+    .trend-panel .trend-originals {
+        grid-template-columns: repeat(2,minmax(0,190px));
+    }
+    .trend-panel .subtle {
+        margin: 14px 0;
+    }
+    .trend-panel h4 {
+        margin: 22px 0 0;
+        font-size: 1.2rem;
+    }
+    @media(max-width:760px) {
+        .trend-panel .mini-grid {
+            grid-template-columns: repeat(2,minmax(0,1fr));
+        }
+        .trend-tabs button {
+            padding: 10px 15px;
+        }
+    }
+  </style>
+ </head>
+ <body>
+  <header class="nav">
+   <a class="word" href="#inicio">
+    SHATIUM
+   </a>
+   <nav aria-label="Navegación" class="navlinks">
+    <a href="#essentials">
+     Essentials
+    </a>
+    <a href="#originals">
+     Originals
+    </a>
+    <a href="#decants">
+     Decants
+    </a>
+    <a href="#privileges">
+     Beneficios
+    </a>
+    <a href="#resenas">
+     Reseñas
+    </a>
+    <a href="#tendencias">
+     Ecuador
+    </a>
+    <a href="#faq">
+     Preguntas
+    </a>
+   </nav>
+   <a class="btn" href="https://shatium.github.io/catalogos.github.io/">
+    Consultar catálogo ↗
+   </a>
+  </header>
+  <main>
+   <!-- ===== PORTADA Y PRESENTACIÓN ===== -->
+   <section class="hero" id="inicio">
+    <img alt="Logotipo SHATIUM" class="logo" decoding="async" loading="lazy" onerror="this.hidden=true;this.parentElement.classList.add('no-photo')" src="shatvf.png"/>
+    <p class="eyebrow">
+     El arte de dejar huella
+    </p>
+    <h1 class="silver">
+     SHATIUM
+    </h1>
+    <h2 style="font-size:clamp(1.3rem,3vw,2rem)">
+     Tu esencia, elevada a la perfección.
+    </h2>
+    <p>
+     Inspiraciones, perfumería original y formatos para descubrir tu próxima fragancia.
+    </p>
+    <div class="actions">
+     <a class="btn" href="#essentials">
+      Explorar colecciones
+     </a>
+     <a class="btn outline" href="https://wa.me/qr/AQ2BQNEGZUDEC1?s=p">
+      Asesoría personal
+     </a>
+    </div>
+   </section>
+   <!-- ===== ESSENTIALS: ejemplos y precios ===== -->
+   <section class="section light" id="essentials">
+    <div class="wrap">
+     <div class="heading">
+      <p class="eyebrow">
+       The Signature Edit
+      </p>
+      <h2>
+       Essentials
+      </h2>
+      <p>
+       Inspiraciones de diseñador. Tu aroma favorito, en una formulación SHATIUM.
+      </p>
+     </div>
+     <div class="mini-grid">
+      <button aria-label="Ver fotografía de Toy Boy - Moschino" aria-pressed="false" class="mini-flip" type="button">
+       <span class="mini-inner">
+        <span class="mini-face mini-front">
+         <span class="mini-mark">
+          ✧
+         </span>
+         <strong>
+          Toy Boy - Moschino
+         </strong>
+         <small class="turnhint">
+          Toca para ver ↻
+         </small>
+        </span>
+        <span class="mini-face mini-back">
+         <img alt="Toy Boy - Moschino" decoding="async" loading="lazy" src="shat1.png"/>
+        </span>
+       </span>
+      </button>
+      <button aria-label="Ver fotografía de Valentino Uomo Born in Roma Intense" aria-pressed="false" class="mini-flip" type="button">
+       <span class="mini-inner">
+        <span class="mini-face mini-front">
+         <span class="mini-mark">
+          ✧
+         </span>
+         <strong>
+          Valentino Uomo Born in Roma Intense
+         </strong>
+         <small class="turnhint">
+          Toca para ver ↻
+         </small>
+        </span>
+        <span class="mini-face mini-back">
+         <img alt="Valentino Uomo Born in Roma Intense" decoding="async" loading="lazy" src="shat2.png"/>
+        </span>
+       </span>
+      </button>
+      <button aria-label="Ver fotografía de Allure Homme Sport" aria-pressed="false" class="mini-flip" type="button">
+       <span class="mini-inner">
+        <span class="mini-face mini-front">
+         <span class="mini-mark">
+          ✧
+         </span>
+         <strong>
+          Allure Homme Sport
+         </strong>
+         <small class="turnhint">
+          Toca para ver ↻
+         </small>
+        </span>
+        <span class="mini-face mini-back">
+         <img alt="Allure Homme Sport" decoding="async" loading="lazy" src="shat3.png"/>
+        </span>
+       </span>
+      </button>
+      <button aria-label="Ver fotografía de Sauvage - Dior" aria-pressed="false" class="mini-flip" type="button">
+       <span class="mini-inner">
+        <span class="mini-face mini-front">
+         <span class="mini-mark">
+          ✧
+         </span>
+         <strong>
+          Sauvage - Dior
+         </strong>
+         <small class="turnhint">
+          Toca para ver ↻
+         </small>
+        </span>
+        <span class="mini-face mini-back">
+         <img alt="Sauvage - Dior" decoding="async" loading="lazy" src="shat4.png"/>
+        </span>
+       </span>
+      </button>
+     </div>
+     <div class="glass panel price">
+      <table>
+       <thead>
+        <tr>
+         <th>
+          Formato
+         </th>
+         <th>
+          Standard
+         </th>
+         <th>
+          Intense
+          <small>
+           +20% esencia
+          </small>
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th>
+          30 ml
+         </th>
+         <td>
+          $13
+         </td>
+         <td>
+          $15
+         </td>
+        </tr>
+        <tr>
+         <th>
+          50 ml
+         </th>
+         <td>
+          $17
+         </td>
+         <td>
+          $20
+         </td>
+        </tr>
+        <tr>
+         <th>
+          100 ml
+         </th>
+         <td>
+          $25
+         </td>
+         <td>
+          $28
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </section>
+   <!-- ===== ESSENTIALS PLUS: ejemplos y precios ===== -->
+   <section class="section" id="plus">
+    <div class="wrap">
+     <div class="heading">
+      <p class="eyebrow">
+       The Private Edit
+      </p>
+      <h2>
+       Essentials Plus
+      </h2>
+      <p>
+       Inspiraciones de perfumería nicho y de autor. Aromas con carácter propio.
+      </p>
+     </div>
+     <div class="mini-grid">
+      <button aria-label="Ver fotografía de Erba Pura - Xerjoff" aria-pressed="false" class="mini-flip" type="button">
+       <span class="mini-inner">
+        <span class="mini-face mini-front">
+         <span class="mini-mark">
+          ✧
+         </span>
+         <strong>
+          Erba Pura - Xerjoff
+         </strong>
+         <small class="turnhint">
+          Toca para ver ↻
+         </small>
+        </span>
+        <span class="mini-face mini-back">
+         <img alt="Erba Pura - Xerjoff" decoding="async" loading="lazy" src="shat15.png"/>
+        </span>
+       </span>
+      </button>
+      <button aria-label="Ver fotografía de Smoking Hot - Kilian" aria-pressed="false" class="mini-flip" type="button">
+       <span class="mini-inner">
+        <span class="mini-face mini-front">
+         <span class="mini-mark">
+          ✧
+         </span>
+         <strong>
+          Smoking Hot - Kilian
+         </strong>
+         <small class="turnhint">
+          Toca para ver ↻
+         </small>
+        </span>
+        <span class="mini-face mini-back">
+         <img alt="Smoking Hot - Kilian" decoding="async" loading="lazy" src="shat16.png"/>
+        </span>
+       </span>
+      </button>
+      <button aria-label="Ver fotografía de Arabians Tonka" aria-pressed="false" class="mini-flip" type="button">
+       <span class="mini-inner">
+        <span class="mini-face mini-front">
+         <span class="mini-mark">
+          ✧
+         </span>
+         <strong>
+          Arabians Tonka
+         </strong>
+         <small class="turnhint">
+          Toca para ver ↻
+         </small>
+        </span>
+        <span class="mini-face mini-back">
+         <img alt="Arabians Tonka" decoding="async" loading="lazy" src="shat17.png"/>
+        </span>
+       </span>
+      </button>
+      <button aria-label="Ver fotografía de Ombré Leather - Tom Ford" aria-pressed="false" class="mini-flip" type="button">
+       <span class="mini-inner">
+        <span class="mini-face mini-front">
+         <span class="mini-mark">
+          ✧
+         </span>
+         <strong>
+          Ombré Leather - Tom Ford
+         </strong>
+         <small class="turnhint">
+          Toca para ver ↻
+         </small>
+        </span>
+        <span class="mini-face mini-back">
+         <img alt="Ombré Leather - Tom Ford" decoding="async" loading="lazy" src="shat18.png"/>
+        </span>
+       </span>
+      </button>
+     </div>
+     <div class="glass panel price">
+      <table>
+       <thead>
+        <tr>
+         <th>
+          Formato
+         </th>
+         <th>
+          Standard
+         </th>
+         <th>
+          Intense
+          <small>
+           +20% esencia
+          </small>
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th>
+          30 ml
+         </th>
+         <td>
+          $14
+         </td>
+         <td>
+          $16
+         </td>
+        </tr>
+        <tr>
+         <th>
+          50 ml
+         </th>
+         <td>
+          $18
+         </td>
+         <td>
+          $20
+         </td>
+        </tr>
+        <tr>
+         <th>
+          100 ml
+         </th>
+         <td>
+          $27
+         </td>
+         <td>
+          $30
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p class="subtle">
+      Standard e Intense son formulaciones de SHATIUM, no perfumes originales de las marcas de referencia.
+     </p>
+    </div>
+   </section>
+   <!-- ===== ORIGINALS: ejemplos y enlace al catálogo ===== -->
+   <section class="section light" id="originals">
+    <div class="wrap">
+     <div class="heading">
+      <p class="eyebrow">
+       The Original Edit
+      </p>
+      <h2>
+       El valor de lo auténtico.
+      </h2>
+     </div>
+     <div class="mini-grid">
+      <button aria-label="Ver fotografía de Bharara King EDP" aria-pressed="false" class="mini-flip" type="button">
+       <span class="mini-inner">
+        <span class="mini-face mini-front">
+         <span class="mini-mark">
+          ✧
+         </span>
+         <strong>
+          Bharara King EDP
+         </strong>
+         <small class="turnhint">
+          Toca para ver ↻
+         </small>
+        </span>
+        <span class="mini-face mini-back">
+         <img alt="Bharara King EDP" decoding="async" loading="lazy" src="shori1.png"/>
+        </span>
+       </span>
+      </button>
+      <button aria-label="Ver fotografía de Club de Nuit Untold EDP" aria-pressed="false" class="mini-flip" type="button">
+       <span class="mini-inner">
+        <span class="mini-face mini-front">
+         <span class="mini-mark">
+          ✧
+         </span>
+         <strong>
+          Club de Nuit Untold EDP
+         </strong>
+         <small class="turnhint">
+          Toca para ver ↻
+         </small>
+        </span>
+        <span class="mini-face mini-back">
+         <img alt="Club de Nuit Untold EDP" decoding="async" loading="lazy" src="shori2.png"/>
+        </span>
+       </span>
+      </button>
+      <button aria-label="Ver fotografía de Odyssey Mandarin Sky EDP" aria-pressed="false" class="mini-flip" type="button">
+       <span class="mini-inner">
+        <span class="mini-face mini-front">
+         <span class="mini-mark">
+          ✧
+         </span>
+         <strong>
+          Odyssey Mandarin Sky EDP
+         </strong>
+         <small class="turnhint">
+          Toca para ver ↻
+         </small>
+        </span>
+        <span class="mini-face mini-back">
+         <img alt="Odyssey Mandarin Sky EDP" decoding="async" loading="lazy" src="shori3.png"/>
+        </span>
+       </span>
+      </button>
+      <button aria-label="Ver fotografía de Club de Nuit Intense Man EDT" aria-pressed="false" class="mini-flip" type="button">
+       <span class="mini-inner">
+        <span class="mini-face mini-front">
+         <span class="mini-mark">
+          ✧
+         </span>
+         <strong>
+          Club de Nuit Intense Man EDT
+         </strong>
+         <small class="turnhint">
+          Toca para ver ↻
+         </small>
+        </span>
+        <span class="mini-face mini-back">
+         <img alt="Club de Nuit Intense Man EDT" decoding="async" loading="lazy" src="shori4.png"/>
+        </span>
+       </span>
+      </button>
+     </div>
+     <div class="section-link">
+      <a class="btn" href="https://shatium.github.io/catalogos.github.io/">
+       Consultar catálogo
+      </a>
+     </div>
+    </div>
+   </section>
+   <!-- ===== DECANTS: formatos, fotografías y combo triple ===== -->
+   <section class="section" id="decants">
+    <div class="wrap">
+     <div class="heading">
+      <p class="eyebrow">
+       The Discovery Edit
+      </p>
+      <h2>
+       Prueba primero. Elige mejor.
+      </h2>
+      <p>
+       Perfumería original fraccionada. Siete fragancias, dos formatos.
+      </p>
+     </div>
+     <div class="mini-grid decant-showcase">
+      <button aria-label="Ver ejemplo de decant de 5 ml" aria-pressed="false" class="mini-flip mini-note" type="button">
+       <span class="mini-inner">
+        <span class="mini-face mini-front">
+         <span class="mini-mark">
+          ✧
+         </span>
+         <strong>
+          Decant · 5 ml
+         </strong>
+         <small>
+          Ideal para probar una fragancia antes de comprarla completa.
+         </small>
+         <small>
+          Aprox. 65 atomizaciones
+         </small>
+         <small class="turnhint">
+          Toca para ver ↻
+         </small>
+        </span>
+        <span class="mini-face mini-back">
+         <img alt="Ejemplo de decant de 5 ml" decoding="async" loading="lazy" src="shat5ml.jpg"/>
+        </span>
+       </span>
+      </button>
+      <button aria-label="Ver ejemplo de decant de 10 ml" aria-pressed="false" class="mini-flip mini-note" type="button">
+       <span class="mini-inner">
+        <span class="mini-face mini-front">
+         <span class="mini-mark">
+          ✧
+         </span>
+         <strong>
+          Decant · 10 ml
+         </strong>
+         <small>
+          Perfecto para usarla más días, viajar o rotar aromas con comodidad.
+         </small>
+         <small>
+          Aprox. 130 atomizaciones
+         </small>
+         <small class="turnhint">
+          Toca para ver ↻
+         </small>
+        </span>
+        <span class="mini-face mini-back">
+         <img alt="Ejemplo de decant de 10 ml" decoding="async" loading="lazy" src="shat10ml.jpg"/>
+        </span>
+       </span>
+      </button>
+      <button aria-label="Ver propuesta Triple Decant" aria-pressed="false" class="mini-flip mini-note" type="button">
+       <span class="mini-inner">
+        <span class="mini-face mini-front">
+         <span class="mini-mark">
+          ✦
+         </span>
+         <strong>
+          Triple Decant
+         </strong>
+         <small>
+          3 decants de 10 ml para armar tu rotación de día, tarde y noche.
+         </small>
+         <small>
+          $25 · selección personalizable
+         </small>
+         <small class="turnhint">
+          Toca para ver ↻
+         </small>
+        </span>
+        <span class="mini-face mini-back">
+         <img alt="Propuesta Triple Decant" decoding="async" loading="lazy" src="trio.jpg"/>
+        </span>
+       </span>
+      </button>
+     </div>
+     <div class="glass panel decant-list">
+      <p class="eyebrow">
+       Disponibles en decant
+      </p>
+      <p>
+       <strong>
+        Bharara King
+       </strong>
+       ·
+       <strong>
+        Asad Bourbon
+       </strong>
+       ·
+       <strong>
+        Asad Elixir
+       </strong>
+       ·
+       <strong>
+        Club de Nuit Intense
+       </strong>
+       ·
+       <strong>
+        Mandarin Sky
+       </strong>
+       ·
+       <strong>
+        Club de Nuit Untold
+       </strong>
+       ·
+       <strong>
+        Odyssey Homme
+       </strong>
+      </p>
+      <p class="subtle">
+       Ideales para descubrir, viajar o alternar entre día, tarde y noche.
+      </p>
+     </div>
+    </div>
+   </section>
+   <!-- ===== BENEFICIOS: refill, combos y envío ===== -->
+   <section class="section light" id="privileges">
+    <div class="wrap">
+     <div class="heading">
+      <p class="eyebrow">
+       SHATIUM Privileges
+      </p>
+      <h2>
+       Más que una fragancia.
+      </h2>
+      <p>
+       Beneficios que acompañan tu elección.
+      </p>
+     </div>
+     <div class="split">
+      <div class="glass panel">
+       <div class="mini-grid benefit-grid">
+        <button aria-label="Ver fotografía de Refill rellenable · 5 ml" aria-pressed="false" class="mini-flip" type="button">
+         <span class="mini-inner">
+          <span class="mini-face mini-front">
+           <span class="mini-mark">
+            ✧
+           </span>
+           <strong>
+            Refill rellenable · 5 ml
+           </strong>
+           <small>
+            Obsequio
+           </small>
+           <small class="turnhint">
+            Toca para ver ↻
+           </small>
+          </span>
+          <span class="mini-face mini-back">
+           <img alt="Refill rellenable · 5 ml" decoding="async" loading="lazy" src="refill.jpg"/>
+          </span>
+         </span>
+        </button>
+       </div>
+       <p>
+        Un refill rellenable de 5 ml por cada perfume de 100 ml elegible.
+       </p>
+      </div>
+      <div class="panel">
+       <h3>
+        Collection Sets
+       </h3>
+       <p>
+        Dos inspiraciones desde $45 · Tres desde $65.
+       </p>
+       <h3>
+        Discovery Privilege
+       </h3>
+       <p>
+        Compra 1 perfume de 100 ml, 3 decants de 10 ml o 5 de 5 ml y desbloquea dos decants adicionales desde $8.90 (5 ml) o $16 (10 ml).
+       </p>
+       <h3>
+        Envío gratis
+       </h3>
+       <p>
+        En compras superiores a $50. Si no alcanzas ese valor, el envío no está incluido.
+       </p>
+      </div>
+     </div>
+    </div>
+   </section>
+   <!-- ===== ECUADOR: tendencias y test olfativo ===== -->
+   <section class="section" id="tendencias">
+    <div class="wrap">
+     <div class="heading">
+      <p class="eyebrow">
+       SHATIUM · Tendencia según tu zona
+      </p>
+      <h2>
+       Tu ciudad también influye.
+      </h2>
+      <p>
+       Responde este test y descubre 4 recomendaciones pensadas para tu estilo y tu entorno.
+      </p>
+     </div>
+     <div class="trend-entry">
+      <button aria-controls="trend-panel" aria-expanded="false" class="btn outline" id="trend-toggle" type="button">
+       ✧ Opciones en tendencia
+      </button>
+     </div>
+     <div class="glass panel trend-panel" hidden="" id="trend-panel">
+      <p class="eyebrow">
+       The SHATIUM Selection
+      </p>
+      <h3>
+       Encuentra tu próxima esencia.
+      </h3>
+      <p>
+       Selección editorial de nuestro catálogo para Ecuador.
+      </p>
+      <div aria-label="Perfil olfativo" class="trend-tabs" role="group">
+       <button aria-pressed="true" data-trend="hombre" type="button">
+        Hombre
+       </button>
+       <button aria-pressed="false" data-trend="mujer" type="button">
+        Mujer
+       </button>
+       <button aria-pressed="false" data-trend="unisex" type="button">
+        Unisex
+       </button>
+      </div>
+      <div aria-live="polite" id="trend-results">
+      </div>
+      <p class="subtle">
+       Sugerencias de estilo; no corresponden a un ranking de búsquedas verificado.
+      </p>
+      <a class="btn outline" href="https://shatium.github.io/catalogos.github.io/">
+       Consultar catálogo ↗
+      </a>
+     </div>
+     <div class="split quiz-layout">
+      <div class="glass panel quiz-panel">
+       <div class="quiz-grid">
+        <label>
+         <span>
+          ¿Dónde vives?
+         </span>
+         <select id="q-city">
+          <option value="">
+           Elige tu ciudad o zona
+          </option>
+          <option value="quito">
+           Quito / valles
+          </option>
+          <option value="ibarra">
+           Ibarra / Atuntaqui / Otavalo
+          </option>
+          <option value="guayaquil">
+           Guayaquil / Samborondón
+          </option>
+          <option value="cuenca">
+           Cuenca
+          </option>
+          <option value="costa">
+           Manta / Portoviejo / Esmeraldas
+          </option>
+          <option value="amazonia">
+           Puyo / Tena / Amazonía
+          </option>
+          <option value="cayambe">
+           Cayambe / Guayllabamba / Yachay
+          </option>
+          <option value="galapagos">
+           Galápagos
+          </option>
+         </select>
+        </label>
+        <label>
+         <span>
+          Tu perfil
+         </span>
+         <select id="q-profile">
+          <option value="">
+           Elige una opción
+          </option>
+          <option value="hombre">
+           Hombre
+          </option>
+          <option value="mujer">
+           Mujer
+          </option>
+          <option value="unisex">
+           Unisex
+          </option>
+         </select>
+        </label>
+        <label>
+         <span>
+          ¿Cuándo usas más perfume?
+         </span>
+         <select id="q-time">
+          <option value="">
+           Elige una opción
+          </option>
+          <option value="dia">
+           De día
+          </option>
+          <option value="noche">
+           De noche
+          </option>
+          <option value="todo">
+           Todo el día
+          </option>
+          <option value="salidas">
+           Salidas y ocasiones especiales
+          </option>
+         </select>
+        </label>
+        <label>
+         <span>
+          Clima de tu rutina
+         </span>
+         <select id="q-climate">
+          <option value="">
+           Elige una opción
+          </option>
+          <option value="fresco">
+           Fresco
+          </option>
+          <option value="templado">
+           Templado
+          </option>
+          <option value="calido">
+           Cálido
+          </option>
+          <option value="humedo">
+           Húmedo
+          </option>
+         </select>
+        </label>
+        <label>
+         <span>
+          Intensidad que prefieres
+         </span>
+         <select id="q-intensity">
+          <option value="">
+           Elige una opción
+          </option>
+          <option value="suave">
+           Suave
+          </option>
+          <option value="media">
+           Media
+          </option>
+          <option value="intensa">
+           Intensa
+          </option>
+         </select>
+        </label>
+        <label>
+         <span>
+          ¿Qué familia te llama más?
+         </span>
+         <select id="q-family">
+          <option value="">
+           Elige una opción
+          </option>
+          <option value="fresh">
+           Fresco / cítrico
+          </option>
+          <option value="sweet">
+           Dulce / avainillado
+          </option>
+          <option value="woody">
+           Amaderado / especiado
+          </option>
+          <option value="floral">
+           Floral / delicado
+          </option>
+         </select>
+        </label>
+        <label>
+         <span>
+          ¿Qué buscas?
+         </span>
+         <select id="q-style">
+          <option value="">
+           Elige una opción
+          </option>
+          <option value="versatil">
+           Algo versátil
+          </option>
+          <option value="presencia">
+           Algo con presencia
+          </option>
+          <option value="elegante">
+           Algo elegante
+          </option>
+          <option value="cozy">
+           Algo cálido y envolvente
+          </option>
+         </select>
+        </label>
+        <label>
+         <span>
+          Tu plan más frecuente
+         </span>
+         <select id="q-occasion">
+          <option value="">
+           Elige una opción
+          </option>
+          <option value="trabajo">
+           Trabajo / universidad
+          </option>
+          <option value="citas">
+           Citas
+          </option>
+          <option value="salidas">
+           Salidas con amigos
+          </option>
+          <option value="formal">
+           Eventos formales
+          </option>
+         </select>
+        </label>
+       </div>
+       <div class="quiz-actions">
+        <button class="btn" id="run-quiz" type="button">
+         Ver mis recomendaciones
+        </button>
+        <button class="btn outline" id="clear-quiz" type="button">
+         Limpiar respuestas
+        </button>
+       </div>
+      </div>
+      <div class="panel quiz-copy">
+       <p class="eyebrow">
+        8 preguntas · 4 recomendaciones
+       </p>
+       <h3 id="quiz-title">
+        Tu recomendación empieza aquí
+       </h3>
+       <p id="quiz-description">
+        El resultado te mostrará 2 opciones de inspiración SHATIUM y 2 opciones de perfumería original de tu catálogo.
+       </p>
+       <ul class="quiz-highlights">
+        <li>
+         Basado en clima, estilo y momento de uso.
+        </li>
+        <li>
+         Inspiraciones + Originals en una sola respuesta.
+        </li>
+        <li>
+         Ideal si no sabes por dónde empezar.
+        </li>
+       </ul>
+      </div>
+     </div>
+     <div aria-live="polite" id="quiz-results">
+     </div>
+     <div class="section-link">
+      <a class="btn" href="https://shatium.github.io/catalogos.github.io/">
+       Explorar catálogo
+      </a>
+     </div>
+    </div>
+   </section>
+   <!-- ===== CULTURA OLFATIVA ===== -->
+   <section class="section" id="guia">
+    <div class="wrap">
+     <div class="heading">
+      <p class="eyebrow">
+       Cultura olfativa
+      </p>
+      <h2>
+       El perfume, a tu manera.
+      </h2>
+     </div>
+     <div class="tiles">
+      <article class="glass panel">
+       <p class="eyebrow">
+        Salida
+       </p>
+       <h3>
+        La primera impresión
+       </h3>
+       <p>
+        Las notas que descubres al aplicar.
+       </p>
+      </article>
+      <article class="glass panel">
+       <p class="eyebrow">
+        Corazón
+       </p>
+       <h3>
+        Su personalidad
+       </h3>
+       <p>
+        El carácter que aparece con el tiempo.
+       </p>
+      </article>
+      <article class="glass panel">
+       <p class="eyebrow">
+        Fondo
+       </p>
+       <h3>
+        La huella final
+       </h3>
+       <p>
+        Las notas que permanecen más tiempo.
+       </p>
+      </article>
+     </div>
+     <div class="section-link">
+      <a class="btn outline" href="#faq">
+       Consejos y preguntas frecuentes
+      </a>
+     </div>
+    </div>
+   </section>
+   <!-- ===== RESEÑAS ===== -->
+   <section class="section" id="resenas">
+    <div class="wrap">
+     <div class="heading">
+      <p class="eyebrow">
+       Experiencias
+      </p>
+      <h2>
+       Lo que nos cuentan.
+      </h2>
+      <p>
+       Opiniones sobre la atención, los pedidos y las fragancias.
+      </p>
+     </div>
+     <div class="reviews">
+      <article class="glass review">
+       <div class="review-head">
+        <span class="initial">
+         J. Z.
+        </span>
+        <span aria-label="5 de 5 estrellas" class="stars">
+         ★★★★★
+        </span>
+       </div>
+       <p>
+        “Wao, quedé sorprendido con el producto, la verdad no me esperaba esa fijación en piel 🔥. Recomendadísimo.”
+       </p>
+      </article>
+      <article class="glass review">
+       <div class="review-head">
+        <span class="initial">
+         L. S.
+        </span>
+        <span aria-label="5 de 5 estrellas" class="stars">
+         ★★★★★
+        </span>
+       </div>
+       <p>
+        “Pedí de envío, me llegó lo más pronto. Lo único que tardó fue el transporte 😅, pero me llegó y estoy por pedir más!!”
+       </p>
+      </article>
+      <article class="glass review">
+       <div class="review-head">
+        <span class="initial">
+         A. G.
+        </span>
+        <span aria-label="4 de 5 estrellas" class="stars">
+         ★★★★☆
+        </span>
+       </div>
+       <p>
+        “El servicio de atención es muy bueno, te ayudan a elegir si no sabes nada de notas olfativas 🥰 súper pacientes.”
+       </p>
+      </article>
+      <article class="glass review">
+       <div class="review-head">
+        <span class="initial">
+         D. C.
+        </span>
+        <span aria-label="4 de 5 estrellas" class="stars">
+         ★★★★☆
+        </span>
+       </div>
+       <p>
+        “Todo chevere, la verdad es que el refill que regalan es un puntazo para llevar a la U o salir de farra. 🍻”
+       </p>
+      </article>
+      <article class="glass review">
+       <div class="review-head">
+        <span class="initial">
+         C. C.
+        </span>
+        <span aria-label="5 de 5 estrellas" class="stars">
+         ★★★★★
+        </span>
+       </div>
+       <p>
+        “Compré un combo para mi esposo y para mí, y la verdad es que la calidad se nota. Nada de olor a alcohol barato, son muy buenos. ✨”
+       </p>
+      </article>
+     </div>
+     <p class="subtle">
+      Opiniones procedentes de la página anterior, pendientes de validación. Se muestran sin fotografías ni nombres completos.
+     </p>
+     <div class="section-link">
+      <a class="btn" href="https://wa.me/qr/AQ2BQNEGZUDEC1?s=p">
+       Compartir mi experiencia ↗
+      </a>
+     </div>
+    </div>
+   </section>
+   <!-- ===== PREGUNTAS FRECUENTES ===== -->
+   <section class="section" id="faq">
+    <div class="wrap">
+     <div class="heading">
+      <p class="eyebrow">
+       Antes de elegir
+      </p>
+      <h2>
+       Preguntas frecuentes.
+      </h2>
+     </div>
+     <div class="faq">
+      <details>
+       <summary>
+        ¿Essentials es perfumería original?
+       </summary>
+       <p>
+        No. Essentials y Plus son inspiraciones. Originals y Decants contienen perfumería original.
+       </p>
+      </details>
+      <details>
+       <summary>
+        ¿Qué diferencia hay entre Standard e Intense?
+       </summary>
+       <p>
+        Intense incorpora un 20% más de esencia respecto a Standard. La duración depende de la fragancia y de la piel.
+       </p>
+      </details>
+      <details>
+       <summary>
+        ¿Cómo conservar mi perfume?
+       </summary>
+       <p>
+        Guárdalo en un lugar fresco, seco y sin luz directa.
+       </p>
+      </details>
+      <details>
+       <summary>
+        ¿Cómo realizo mi pedido?
+       </summary>
+       <p>
+        Explora
+        <a href="https://shatium.github.io/catalogos.github.io/">
+         <u>
+          nuestro catálogo
+         </u>
+        </a>
+        , arma tu pedido y coordina por WhatsApp.
+       </p>
+      </details>
+      <details>
+       <summary>
+        ¿Las entregas personales tienen un costo adicional?
+       </summary>
+       <p>
+        No. Las entregas personales coordinadas no tienen costo adicional.
+       </p>
+      </details>
+      <details>
+       <summary>
+        ¿Dónde realizan entregas personales?
+       </summary>
+       <div class="delivery">
+        <div>
+         <strong>
+          Quito y valles
+         </strong>
+         <p>
+          Cumbayá · Tumbaco · Pifo · Tababela · Yaruquí · Checa · El Quinche
+         </p>
+        </div>
+        <div>
+         <strong>
+          Ruta norte
+         </strong>
+         <p>
+          Cusubamba · Guayllabamba · Cayambe · Otavalo · Atuntaqui · Ibarra
+         </p>
+        </div>
+        <div>
+         <strong>
+          Destino final
+         </strong>
+         <p>
+          Yachay Tech · Urcuquí
+         </p>
+        </div>
+       </div>
+       <p>
+        Coordina el punto y horario por WhatsApp.
+       </p>
+      </details>
+      <details>
+       <summary>
+        ¿Cuándo es gratis el envío?
+       </summary>
+       <p>
+        En compras superiores a $50. Por debajo de ese umbral o exactamente $50, el envío no está incluido.
+       </p>
+      </details>
+      <details>
+       <summary>
+        ¿Un decant es una inspiración?
+       </summary>
+       <p>
+        No. Es una porción de perfume original, en 5 o 10 ml.
+       </p>
+      </details>
+      <details>
+       <summary>
+        ¿El refill viene con perfume?
+       </summary>
+       <p>
+        Es un atomizador vacío y rellenable de 5 ml, para llevar tu fragancia favorita.
+       </p>
+      </details>
+      <details>
+       <summary>
+        ¿Cómo desbloqueo Discovery Privilege?
+       </summary>
+       <p>
+        Con un perfume de 100 ml de cualquier línea, 3 decants de 10 ml o 5 decants de 5 ml.
+       </p>
+      </details>
+      <details>
+       <summary>
+        ¿Puedo personalizar mi combo?
+       </summary>
+       <p>
+        Sí. Elige las opciones disponibles directamente en el catálogo.
+       </p>
+      </details>
+      <details>
+       <summary>
+        ¿Cuánto dura una fragancia?
+       </summary>
+       <p>
+        Depende de la fórmula, la piel, el clima y la aplicación.
+       </p>
+      </details>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <a class="word" href="#inicio">
+    SHATIUM
+   </a>
+   <p>
+    Tu próxima esencia te espera.
+   </p>
+   <a class="btn" href="https://wa.me/qr/AQ2BQNEGZUDEC1?s=p">
+    Contactar con SHATIUM
+   </a>
+   <a href="#inicio">
+    Volver al inicio ↑
+   </a>
+  </footer>
+  <!-- ===== JAVASCRIPT: INTERACCIONES Y RECOMENDACIONES ===== -->
+  <script>
+       // Animaciones visibles en pantalla
+    if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(entries => entries.forEach(e => e.target.classList.toggle('visible', e.isIntersecting)), {
+            threshold: .15
+        });
+        document.querySelectorAll('.float').forEach(el => observer.observe(el));
+    }
+
+    // Fotografías y tarjetas de cada perfume
+    const cards = {
+        "shat1": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Toy Boy - Moschino\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Toy Boy - Moschino</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat1.png\" alt=\"Toy Boy - Moschino\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat2": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Valentino Uomo Born in Roma Intense\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Valentino Uomo Born in Roma Intense</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat2.png\" alt=\"Valentino Uomo Born in Roma Intense\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat3": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Allure Homme Sport\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Allure Homme Sport</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat3.png\" alt=\"Allure Homme Sport\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat4": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Sauvage - Dior\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Sauvage - Dior</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat4.png\" alt=\"Sauvage - Dior\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat5": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Acqua di Giò Profumo\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Acqua di Giò Profumo</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat5.png\" alt=\"Acqua di Giò Profumo\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat6": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Bleu L&#x27;Exclusif - Chanel\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Bleu L&#x27;Exclusif - Chanel</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat6.png\" alt=\"Bleu L&#x27;Exclusif - Chanel\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat7": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de SWY Absolutely\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>SWY Absolutely</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat7.png\" alt=\"SWY Absolutely\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat8": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Meow - Katy Perry\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Meow - Katy Perry</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat8.png\" alt=\"Meow - Katy Perry\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat9": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Q by Dolce &amp; Gabbana\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Q by Dolce &amp; Gabbana</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat9.png\" alt=\"Q by Dolce &amp; Gabbana\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat10": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Live - JLo\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Live - JLo</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat10.png\" alt=\"Live - JLo\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat11": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de La Vie Est Belle Rose\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>La Vie Est Belle Rose</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat11.png\" alt=\"La Vie Est Belle Rose\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat12": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Black Opium - YSL\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Black Opium - YSL</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat12.png\" alt=\"Black Opium - YSL\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat13": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Yes I Am Delicious\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Yes I Am Delicious</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat13.png\" alt=\"Yes I Am Delicious\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat14": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Olympéa Absolu - Rabanne\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Olympéa Absolu - Rabanne</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat14.png\" alt=\"Olympéa Absolu - Rabanne\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat15": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Erba Pura - Xerjoff\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Erba Pura - Xerjoff</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat15.png\" alt=\"Erba Pura - Xerjoff\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat16": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Smoking Hot - Kilian\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Smoking Hot - Kilian</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat16.png\" alt=\"Smoking Hot - Kilian\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat17": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Arabians Tonka\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Arabians Tonka</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat17.png\" alt=\"Arabians Tonka\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat18": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Ombré Leather - Tom Ford\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Ombré Leather - Tom Ford</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat18.png\" alt=\"Ombré Leather - Tom Ford\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat19": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Baccarat Rouge 540\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Baccarat Rouge 540</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat19.png\" alt=\"Baccarat Rouge 540\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat20": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Tobacco Vanille\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Tobacco Vanille</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat20.png\" alt=\"Tobacco Vanille\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat21": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Absolu Aventus\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Absolu Aventus</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat21.png\" alt=\"Absolu Aventus\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat22": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Delina Exclusif\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Delina Exclusif</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat22.png\" alt=\"Delina Exclusif\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shat23": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Angels&#x27; Share\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Angels&#x27; Share</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shat23.png\" alt=\"Angels&#x27; Share\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shori1": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Bharara King EDP\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Bharara King EDP</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shori1.png\" alt=\"Bharara King EDP\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shori2": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Club de Nuit Untold EDP\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Club de Nuit Untold EDP</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shori2.png\" alt=\"Club de Nuit Untold EDP\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shori3": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Odyssey Mandarin Sky EDP\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Odyssey Mandarin Sky EDP</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shori3.png\" alt=\"Odyssey Mandarin Sky EDP\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shori4": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Club de Nuit Intense Man EDT\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Club de Nuit Intense Man EDT</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shori4.png\" alt=\"Club de Nuit Intense Man EDT\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "shori5": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Odyssey Homme Black EDP\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Odyssey Homme Black EDP</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"shori5.png\" alt=\"Odyssey Homme Black EDP\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "deshat1": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Bharara King EDP\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Bharara King EDP</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"deshat1.png\" alt=\"Bharara King EDP\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "deshat7": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Lattafa Asad Bourbon EDP\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Lattafa Asad Bourbon EDP</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"deshat7.png\" alt=\"Lattafa Asad Bourbon EDP\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "deshat6": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Lattafa Asad Elixir EDP\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Lattafa Asad Elixir EDP</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"deshat6.png\" alt=\"Lattafa Asad Elixir EDP\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "deshat2": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Club de Nuit Untold EDP\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Club de Nuit Untold EDP</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"deshat2.png\" alt=\"Club de Nuit Untold EDP\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "deshat3": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Odyssey Mandarin Sky EDP\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Odyssey Mandarin Sky EDP</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"deshat3.png\" alt=\"Odyssey Mandarin Sky EDP\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "deshat4": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Club de Nuit Intense Man EDT\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Club de Nuit Intense Man EDT</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"deshat4.png\" alt=\"Club de Nuit Intense Man EDT\" loading=\"lazy\" decoding=\"async\"></span></span></button>", "deshat5": "<button type=\"button\" class=\"mini-flip\" aria-pressed=\"false\" aria-label=\"Ver fotografía de Odyssey Homme Black EDP\"><span class=\"mini-inner\"><span class=\"mini-face mini-front\"><span class=\"mini-mark\">✧</span><strong>Odyssey Homme Black EDP</strong><small class=\"turnhint\">Toca para ver ↻</small></span><span class=\"mini-face mini-back\"><img src=\"deshat5.png\" alt=\"Odyssey Homme Black EDP\" loading=\"lazy\" decoding=\"async\"></span></span></button>"
+    };
+
+    // Test olfativo: perfiles de inspiraciones
+    const inspirationProfiles = [
+        {
+            key: 'shat3', family: 'fresh', intensity: 'media', genders: [
+                'hombre', 'unisex'
+            ], climates: [
+                'calido', 'templado', 'humedo'
+            ], times: [
+                'dia', 'todo'
+            ], styles: [
+                'versatil', 'elegante'
+            ], occasions: [
+                'trabajo', 'salidas', 'formal'
+            ], cities: [
+                'guayaquil', 'costa', 'galapagos', 'quito', 'ibarra', 'cuenca', 'cayambe'
+            ]
+        },
+        {
+            key: 'shat4', family: 'woody', intensity: 'media', genders: [
+                'hombre'
+            ], climates: [
+                'calido', 'templado'
+            ], times: [
+                'todo', 'salidas'
+            ], styles: [
+                'presencia', 'versatil'
+            ], occasions: [
+                'trabajo', 'salidas'
+            ], cities: [
+                'guayaquil', 'costa', 'ibarra', 'quito'
+            ]
+        },
+        {
+            key: 'shat2', family: 'woody', intensity: 'intensa', genders: [
+                'hombre'
+            ], climates: [
+                'fresco', 'templado'
+            ], times: [
+                'noche', 'salidas'
+            ], styles: [
+                'elegante', 'presencia'
+            ], occasions: [
+                'citas', 'formal'
+            ], cities: [
+                'quito', 'cuenca', 'ibarra', 'cayambe'
+            ]
+        },
+        {
+            key: 'shat7', family: 'sweet', intensity: 'intensa', genders: [
+                'hombre'
+            ], climates: [
+                'fresco', 'templado'
+            ], times: [
+                'noche', 'salidas'
+            ], styles: [
+                'cozy', 'presencia'
+            ], occasions: [
+                'citas', 'salidas'
+            ], cities: [
+                'quito', 'ibarra', 'cuenca', 'cayambe'
+            ]
+        },
+        {
+            key: 'shat9', family: 'floral', intensity: 'media', genders: [
+                'mujer'
+            ], climates: [
+                'calido', 'templado'
+            ], times: [
+                'dia', 'todo'
+            ], styles: [
+                'elegante', 'versatil'
+            ], occasions: [
+                'trabajo', 'citas'
+            ], cities: [
+                'guayaquil', 'costa', 'quito', 'cuenca', 'galapagos'
+            ]
+        },
+        {
+            key: 'shat12', family: 'sweet', intensity: 'intensa', genders: [
+                'mujer'
+            ], climates: [
+                'fresco', 'templado'
+            ], times: [
+                'noche', 'salidas'
+            ], styles: [
+                'cozy', 'presencia'
+            ], occasions: [
+                'citas', 'salidas'
+            ], cities: [
+                'quito', 'ibarra', 'cuenca', 'cayambe'
+            ]
+        },
+        {
+            key: 'shat22', family: 'floral', intensity: 'media', genders: [
+                'mujer'
+            ], climates: [
+                'fresco', 'templado'
+            ], times: [
+                'dia', 'todo'
+            ], styles: [
+                'elegante', 'versatil'
+            ], occasions: [
+                'formal', 'trabajo'
+            ], cities: [
+                'quito', 'cuenca', 'ibarra'
+            ]
+        },
+        {
+            key: 'shat23', family: 'sweet', intensity: 'intensa', genders: [
+                'unisex'
+            ], climates: [
+                'fresco', 'templado'
+            ], times: [
+                'noche', 'salidas'
+            ], styles: [
+                'cozy', 'elegante'
+            ], occasions: [
+                'citas', 'formal'
+            ], cities: [
+                'quito', 'cuenca', 'ibarra', 'cayambe'
+            ]
+        },
+        {
+            key: 'shat15', family: 'fresh', intensity: 'media', genders: [
+                'unisex'
+            ], climates: [
+                'calido', 'templado', 'humedo'
+            ], times: [
+                'todo', 'dia'
+            ], styles: [
+                'versatil', 'elegante'
+            ], occasions: [
+                'trabajo', 'salidas'
+            ], cities: [
+                'guayaquil', 'costa', 'amazonia', 'galapagos'
+            ]
+        },
+        {
+            key: 'shat19', family: 'woody', intensity: 'intensa', genders: [
+                'unisex'
+            ], climates: [
+                'fresco', 'templado'
+            ], times: [
+                'noche', 'salidas'
+            ], styles: [
+                'presencia', 'elegante'
+            ], occasions: [
+                'formal', 'citas'
+            ], cities: [
+                'quito', 'ibarra', 'cuenca'
+            ]
+        },
+        {
+            key: 'shat20', family: 'woody', intensity: 'intensa', genders: [
+                'unisex'
+            ], climates: [
+                'fresco', 'templado'
+            ], times: [
+                'noche', 'salidas'
+            ], styles: [
+                'cozy', 'presencia'
+            ], occasions: [
+                'formal', 'salidas'
+            ], cities: [
+                'quito', 'ibarra', 'cuenca'
+            ]
+        }
+    ];
+
+    // Test olfativo: perfiles de originales
+    const originalProfiles = [
+        {
+            key: 'shori1', family: 'fresh', intensity: 'media', genders: [
+                'hombre', 'unisex'
+            ], climates: [
+                'calido', 'templado'
+            ], times: [
+                'todo', 'dia'
+            ], styles: [
+                'versatil', 'presencia'
+            ], occasions: [
+                'trabajo', 'salidas'
+            ], cities: [
+                'guayaquil', 'costa', 'galapagos', 'quito'
+            ]
+        },
+        {
+            key: 'shori2', family: 'sweet', intensity: 'intensa', genders: [
+                'mujer', 'unisex'
+            ], climates: [
+                'fresco', 'templado'
+            ], times: [
+                'noche', 'salidas'
+            ], styles: [
+                'elegante', 'cozy'
+            ], occasions: [
+                'citas', 'formal'
+            ], cities: [
+                'quito', 'cuenca', 'ibarra'
+            ]
+        },
+        {
+            key: 'shori3', family: 'fresh', intensity: 'media', genders: [
+                'hombre', 'unisex'
+            ], climates: [
+                'calido', 'templado', 'humedo'
+            ], times: [
+                'dia', 'todo'
+            ], styles: [
+                'versatil', 'elegante'
+            ], occasions: [
+                'salidas', 'trabajo'
+            ], cities: [
+                'guayaquil', 'costa', 'amazonia', 'galapagos'
+            ]
+        },
+        {
+            key: 'shori4', family: 'woody', intensity: 'intensa', genders: [
+                'hombre'
+            ], climates: [
+                'calido', 'templado', 'humedo'
+            ], times: [
+                'noche', 'salidas'
+            ], styles: [
+                'presencia', 'elegante'
+            ], occasions: [
+                'salidas', 'formal'
+            ], cities: [
+                'guayaquil', 'costa', 'quito', 'amazonia'
+            ]
+        },
+        {
+            key: 'shori5', family: 'woody', intensity: 'media', genders: [
+                'hombre', 'unisex'
+            ], climates: [
+                'fresco', 'templado'
+            ], times: [
+                'noche', 'todo'
+            ], styles: [
+                'elegante', 'versatil'
+            ], occasions: [
+                'formal', 'trabajo'
+            ], cities: [
+                'quito', 'ibarra', 'cuenca', 'cayambe'
+            ]
+        }
+    ];
+
+    // Cálculo de compatibilidad y resultados
+    function scorePerfume(item, answers) { let score = 0; if (item.genders.includes(answers.profile))
+        score += 3; if (item.climates.includes(answers.climate))
+        score += 2; if (item.family === answers.family)
+        score += 3; if (item.intensity === answers.intensity)
+        score += 2; if (item.times.includes(answers.time))
+        score += 2; if (item.styles.includes(answers.style))
+        score += 2; if (item.occasions.includes(answers.occasion))
+        score += 2; if (item.cities.includes(answers.city))
+        score += 2; return score; }
+    function topMatches(source, answers, count) { return [
+        ...source
+    ].map(item => ({
+        ...item, score: scorePerfume(item, answers)
+    })).sort((a, b) => b.score - a.score).slice(0, count); }
+    function renderQuizResults() {
+        const answers = {
+            city: document.getElementById('q-city').value, profile: document.getElementById('q-profile').value, time: document.getElementById('q-time').value, climate: document.getElementById('q-climate').value, intensity: document.getElementById('q-intensity').value, family: document.getElementById('q-family').value, style: document.getElementById('q-style').value, occasion: document.getElementById('q-occasion').value
+        };
+        if (Object.values(answers).some(v => !v)) {
+            document.getElementById('quiz-title').textContent = 'Faltan algunas respuestas';
+            document.getElementById('quiz-description').textContent = 'Completa las 8 preguntas para ver una recomendación más precisa.';
+            document.getElementById('quiz-results').innerHTML = '';
+            return;
+        }
+        const insp = topMatches(inspirationProfiles, answers, 2);
+        const orig = topMatches(originalProfiles, answers, 2);
+        document.getElementById('quiz-title').textContent = 'Tu selección SHATIUM';
+        document.getElementById('quiz-description').textContent = 'Estas 4 opciones combinan tu ciudad, tu estilo y el momento en que más usas perfume.';
+        document.getElementById('quiz-results').innerHTML = `<div class="recommend-group"><h3>Inspiraciones para ti</h3><div class="mini-grid">${insp.map(x => cards[x.key]).join('')}</div></div><div class="recommend-group"><h3>Originals para descubrir</h3><div class="mini-grid">${orig.map(x => cards[x.key]).join('')}</div></div>`;
+    }
+
+    // Reiniciar el test
+    function clearQuiz() { [
+        'q-city', 'q-profile', 'q-time', 'q-climate', 'q-intensity', 'q-family', 'q-style', 'q-occasion'
+    ].forEach(id => document.getElementById(id).value = ''); document.getElementById('quiz-title').textContent = 'Tu recomendación empieza aquí'; document.getElementById('quiz-description').textContent = 'El resultado te mostrará 2 opciones de inspiración SHATIUM y 2 opciones de perfumería original de tu catálogo.'; document.getElementById('quiz-results').innerHTML = ''; }
+    document.addEventListener('click', e => { const flip = e.target.closest('.mini-flip'); if (flip) {
+        flip.setAttribute('aria-pressed', String(flip.getAttribute('aria-pressed') !== 'true'));
+        return;
+    } if (e.target.closest('#run-quiz')) {
+        renderQuizResults();
+        return;
+    } if (e.target.closest('#clear-quiz')) {
+        clearQuiz();
+        return;
+    } });
+
+    // Selecciones editoriales por perfil
+    const trendSelections = {
+        hombre: {
+            inspirations: [
+                'shat4', 'shat2', 'shat3', 'shat7'
+            ], originals: [
+                'shori1', 'shori4'
+            ]
+        }, mujer: {
+            inspirations: [
+                'shat9', 'shat12', 'shat11', 'shat22'
+            ], originals: [
+                'shori2', 'shori1'
+            ]
+        }, unisex: {
+            inspirations: [
+                'shat15', 'shat17', 'shat19', 'shat23'
+            ], originals: [
+                'shori2', 'shori1'
+            ]
+        }
+    };
+    function renderTrends(profile) { const selection = trendSelections[profile]; document.querySelectorAll('[data-trend]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.trend === profile))); document.getElementById('trend-results').innerHTML = '<h4>Inspiraciones SHATIUM</h4><div class="mini-grid">' + selection.inspirations.map(k => cards[k]).join('') + '</div><h4>' + (profile === 'hombre' ? 'Originals' : 'Originals · alternativas de perfil amplio') + '</h4><div class="mini-grid trend-originals">' + selection.originals.map(k => cards[k]).join('') + '</div>' + (profile === 'hombre' ? '' : '<p class="subtle">Untold es unisex; Bharara King se comercializa como masculino, pero puedes explorarlo si disfrutas los aromas frutales y dulces.</p>'); }
+    document.getElementById('trend-toggle').addEventListener('click', function () { const panel = document.getElementById('trend-panel'); panel.hidden = !panel.hidden; this.setAttribute('aria-expanded', String(!panel.hidden)); if (!panel.hidden)
+        renderTrends(document.querySelector('[data-trend][aria-pressed=true]').dataset.trend); });
+    document.querySelectorAll('[data-trend]').forEach(b => b.addEventListener('click', () => renderTrends(b.dataset.trend)));
+  </script>
+ </body>
+</html>
